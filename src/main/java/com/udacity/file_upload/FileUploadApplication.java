@@ -17,19 +17,19 @@ public class FileUploadApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(FileUploadApplication.class, args);
 	}
-	@Bean
-	public ServletRegistrationBean<HelloServlet> getServletRegistrationBean()
-	{
-		ServletRegistrationBean<HelloServlet> helloServlet = new ServletRegistrationBean<>(new HelloServlet());
-		helloServlet.addUrlMappings("/servlet","/helloServlet");
-		return helloServlet;
-	}
-	@Bean
-	public FilterRegistrationBean<HelloFilter> getFilterRegistrationBean()
-	{
-		FilterRegistrationBean<HelloFilter> helloFilter = new FilterRegistrationBean<>(new HelloFilter());
-		helloFilter.addUrlPatterns("/servlet","/helloServlet");
-		return helloFilter;
-	}
+//	@Bean
+//	public ServletRegistrationBean<HelloServlet> getServletRegistrationBean()
+//	{
+//		ServletRegistrationBean<HelloServlet> helloServlet = new ServletRegistrationBean<>(new HelloServlet());
+//		helloServlet.addUrlMappings("/servlet","/helloServlet");
+//		return helloServlet;
+//	}
+//	@Bean
+//	public FilterRegistrationBean<HelloFilter> getFilterRegistrationBean()
+//	{
+//		FilterRegistrationBean<HelloFilter> helloFilter = new FilterRegistrationBean<>(new HelloFilter());
+//		helloFilter.addUrlPatterns("/servlet","/helloServlet");
+//		return helloFilter;
+//	}
 
 }
